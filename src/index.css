@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Define @font-face for Elianto-Regular font */
+@font-face {
+    font-family: 'Elianto-Regular';
+    src: url("./assets/fonts/Elianto-Regular.otf") format('opentype');
+}
+
+.font-elianto-regular {
+    font-family: 'Elianto-Regular', sans-serif;
+}
+
+.skill-card {
+    @apply p-4 rounded-lg shadow-sm shadow-[#C72C41] text-[#EEEEEE];
+}
+
+.skill-heading {
+    @apply text-base font-semibold text-center mb-4;
+}
+
+.skill-grid {
+    @apply grid grid-cols-4 gap-2 place-items-center;
+}
