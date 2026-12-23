@@ -1,5 +1,5 @@
 import axios from 'axios';
-const BASE_URL = 'http://localhost:3500';
+const BASE_URL = 'https://ashwink123backend.onrender.com';
 
 const axios_instance = axios.create({
     baseURL: BASE_URL
