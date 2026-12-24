@@ -111,8 +111,8 @@ const About = () => {
       {/* Resume Download */}
       <section className="mt-8 flex justify-center">
         <a
-          href={`${import.meta.env.BASE_URL}resume.pdf`}
-          download="Ashwin_Krishnan_Resume.pdf"
+          href={`${import.meta.env.BASE_URL}resume.docx`}
+          download="Ashwin_Krishnan_Resume.docx"
           className="inline-flex items-center gap-2 px-6 py-3
             bg-[#C72C41] text-white rounded-lg font-medium
             hover:bg-[#a92336] hover:scale-105

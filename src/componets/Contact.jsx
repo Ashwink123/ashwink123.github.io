@@ -20,6 +20,8 @@ const Contact = () => {
   const [isSubmit, setIsSubmit] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
 
+  const formRef = useRef(null);
+
   const nameRef = useRef(null);
   const emailRef = useRef(null);
   const messageRef = useRef(null);
@@ -30,6 +32,7 @@ const Contact = () => {
     if (isLoading) return;
 
     setError(false);
+    setIsSubmit(false);
     setIsLoading(true);
 
     const name = nameRef.current.value;
@@ -41,6 +44,9 @@ const Contact = () => {
       .then(() => {
         setIsSubmit(true);
         setError(false);
+
+        // Reset all form fields after successful submission
+        formRef.current?.reset();
       })
       .catch(() => {
         setError(true);
@@ -90,7 +96,6 @@ const Contact = () => {
       />
 
       <div className="max-w-6xl mx-auto">
-
         {/* Page heading */}
         <motion.div
           className="text-center mb-12 sm:mb-16"
@@ -155,8 +160,11 @@ const Contact = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
           >
-            <form onSubmit={handleSubmit} className="space-y-5">
-
+            <form
+              ref={formRef}
+              onSubmit={handleSubmit}
+              className="space-y-5"
+            >
               {/* Name and email */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
