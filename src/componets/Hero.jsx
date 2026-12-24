@@ -52,7 +52,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="https://ashwink123backend.onrender.com"
+              href="https://ashwink123.github.io/"
               aria-label="Website"
             >
               <Globe size={30} className="text-[#C72C41]" />
